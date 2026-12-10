@@ -1,4 +1,4 @@
-# Undo browser
+# vimwok-undo-browser
 
 Inspect and jump to nodes in Neovim’s undotree.
 
